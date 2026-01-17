@@ -1,0 +1,7 @@
+{
+  "name": "Review Detector",
+  "description": "An advanced NLP-powered application to detect, identify, and verify the authenticity of reviews using Lexicon-Enhanced LSTM methodologies and sentiment analysis.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
